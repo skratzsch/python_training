@@ -13,11 +13,11 @@ Das Script analysiert DNS Log Dateien und sucht nach verdächtigen Aktivitäten 
 
 Da die Daten nicht generiert sind, kann es vorkommen, das manche Indikatoren keine Result zurückliefern.
 
-
+### Penetration Testing und Schwachstellen-Scans
 
 
 ### Brainstorming für mögliche Anwendungsfälle von Python und LLMs im Bereich IT-Security
- Penetration Testing und Schwachstellen-Scans (z.B. mit scapy, nmap, shodan)
+ 
  Malware-Analyse und Reverse Engineering
  Entwicklung von Security-Tools und Skripten
  Einsatz von LLMs zur Unterstützung bei Forensik, Threat Intelligence oder Social Engineering
